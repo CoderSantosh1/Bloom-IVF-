@@ -1,0 +1,70 @@
+{
+  "key": "BloomIvfTreatments1",
+  "sectionType": "Treatments",
+  "folder": "page",
+  "name": "BloomIvfTreatments1",
+  "editorFields": [
+    "heading",
+    "actionLabel",
+    "buttonHref",
+    "items"
+  ],
+  "defaultContent": {
+    "id": "treatments",
+    "items": [
+      {
+        "href": "#contact",
+        "icon": "microscope",
+        "tone": "rose",
+        "image": {
+          "alt": "Precision inverted microscope inside the IVF laboratory",
+          "src": "assets/clinic/treatment-ivf.jpg"
+        },
+        "title": "IVF Treatment",
+        "description": "Tailored in-vitro fertilization cycles supported by gentle monitoring and high-precision embryology care."
+      },
+      {
+        "href": "#contact",
+        "icon": "dna",
+        "tone": "teal",
+        "image": {
+          "alt": "Embryologist operating ICSI micromanipulation controls",
+          "src": "assets/clinic/treatment-icsi.jpg"
+        },
+        "title": "ICSI Procedure",
+        "description": "Advanced intracytoplasmic sperm injection designed to maximize fertilization in complex fertility journeys."
+      },
+      {
+        "href": "#contact",
+        "icon": "heart",
+        "tone": "mint",
+        "image": {
+          "alt": "High-resolution ultrasound scan monitor during fertility assessment",
+          "src": "assets/clinic/treatment-iui.jpg"
+        },
+        "title": "IUI Therapy",
+        "description": "Minimally invasive intrauterine insemination carefully timed to support natural conception success."
+      },
+      {
+        "href": "#contact",
+        "icon": "snowflake",
+        "tone": "lilac",
+        "image": {
+          "alt": "Laboratory specialists preparing cryopreservation samples",
+          "src": "assets/clinic/treatment-freezing.jpg"
+        },
+        "title": "Egg Freezing",
+        "description": "Safe vitrification cryopreservation giving you the freedom to preserve your fertility for the future."
+      }
+    ],
+    "heading": {
+      "icon": "sparkles",
+      "title": "Personalized Treatments for",
+      "pretitle": "Our Fertility Programs",
+      "highlight": "Every Journey",
+      "description": "Comprehensive, science-backed reproductive care plans designed around your unique health, comfort, and dreams of building a family."
+    },
+    "actionLabel": "Learn More",
+    "buttonHref": "#contact"
+  }
+}

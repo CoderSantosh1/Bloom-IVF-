@@ -1,0 +1,56 @@
+{
+  "key": "BloomIvfTopbar1",
+  "sectionType": "Topbar",
+  "folder": "topbar",
+  "name": "BloomIvfTopbar1",
+  "editorFields": [
+    "socialLabel",
+    "items",
+    "socialLinks"
+  ],
+  "defaultContent": {
+    "items": [
+      {
+        "href": "https://www.google.com/maps/search/?api=1&query=245+Wellness+Avenue+Austin+TX+78701",
+        "icon": "pin",
+        "label": "Our Location",
+        "value": "245 Wellness Avenue, Suite 300, Austin, TX 78701"
+      },
+      {
+        "href": "tel:+15125550194",
+        "icon": "phone",
+        "label": "Call Us",
+        "value": "+1 (512) 555-0194"
+      },
+      {
+        "href": "mailto:care@bloomivfcenter.com",
+        "icon": "mail",
+        "label": "Email Us",
+        "value": "care@bloomivfcenter.com"
+      }
+    ],
+    "socialLabel": "Follow Us:",
+    "socialLinks": [
+      {
+        "url": "https://facebook.com",
+        "icon": "facebook",
+        "name": "Facebook"
+      },
+      {
+        "url": "https://instagram.com",
+        "icon": "instagram",
+        "name": "Instagram"
+      },
+      {
+        "url": "https://youtube.com",
+        "icon": "youtube",
+        "name": "YouTube"
+      },
+      {
+        "url": "https://linkedin.com",
+        "icon": "linkedin",
+        "name": "LinkedIn"
+      }
+    ]
+  }
+}

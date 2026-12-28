@@ -1,0 +1,71 @@
+{
+  "key": "BloomIvfHeader1",
+  "sectionType": "Header",
+  "folder": "header",
+  "name": "BloomIvfHeader1",
+  "editorFields": [
+    "logo",
+    "name",
+    "subtitle",
+    "action",
+    "menu"
+  ],
+  "defaultContent": {
+    "logo": {
+      "alt": "Bloom IVF Fertility Center Emblem",
+      "src": "assets/clinic/emblem.svg"
+    },
+    "menu": [
+      {
+        "id": "item-1",
+        "url": "#home",
+        "label": "Home"
+      },
+      {
+        "id": "item-2",
+        "url": "#about",
+        "label": "About Us"
+      },
+      {
+        "id": "item-3",
+        "url": "#treatments",
+        "label": "Treatments"
+      },
+      {
+        "id": "item-4",
+        "url": "#facilities",
+        "label": "Facilities"
+      },
+      {
+        "id": "item-5",
+        "url": "#specialists",
+        "label": "Specialists"
+      },
+      {
+        "id": "item-6",
+        "url": "#testimonials",
+        "label": "Stories"
+      },
+      {
+        "id": "item-7",
+        "url": "#gallery",
+        "label": "Gallery"
+      },
+      {
+        "id": "item-8",
+        "url": "#faq",
+        "label": "FAQs"
+      }
+    ],
+    "name": "Bloom IVF",
+    "action": {
+      "href": "#contact",
+      "name": "Book Visit"
+    },
+    "openMenu": "Open navigation",
+    "subtitle": "Fertility Center",
+    "closeMenu": "Close navigation",
+    "headerType": "sticky",
+    "navigationLabel": "Main navigation"
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "key": "BloomIvfBanner1",
+  "sectionType": "Banner",
+  "folder": "banner",
+  "name": "BloomIvfBanner1",
+  "editorFields": [
+    "pretitle",
+    "title",
+    "highlight",
+    "images"
+  ],
+  "defaultContent": {
+    "id": "home",
+    "title": "Bloom IVF",
+    "images": [
+      {
+        "alt": "Joyful couple holding their newborn baby inside the serene Bloom IVF clinic lounge",
+        "src": "assets/clinic/hero-1.jpg"
+      },
+      {
+        "alt": "Compassionate fertility specialist consulting warmly with a hopeful patient",
+        "src": "assets/clinic/facility-ultrasound.jpg"
+      }
+    ],
+    "controls": {
+      "next": "Next slide",
+      "label": "Fertility center highlights",
+      "previous": "Previous slide",
+      "showItem": "Show slide {number}"
+    },
+    "pretitle": "Welcome to",
+    "highlight": "Fertility Center"
+  }
+}

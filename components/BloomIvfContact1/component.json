@@ -1,0 +1,65 @@
+{
+  "key": "BloomIvfContact1",
+  "sectionType": "Contact",
+  "folder": "contact",
+  "name": "BloomIvfContact1",
+  "editorFields": [
+    "heading",
+    "details",
+    "form"
+  ],
+  "defaultContent": {
+    "id": "contact",
+    "form": {
+      "title": "Book a Consultation",
+      "fields": {
+        "name": "Your Name",
+        "email": "Your Email",
+        "phone": "Your Phone",
+        "inquiry": "Select Treatment",
+        "message": "Your Message"
+      },
+      "options": [
+        "IVF Consultation",
+        "ICSI & Male Fertility",
+        "IUI Therapy",
+        "Egg Freezing",
+        "General Inquiry"
+      ],
+      "feedback": "Review and send the draft in your email app.",
+      "recipient": "care@bloomivfcenter.com",
+      "submitLabel": "Request Callback"
+    },
+    "details": {
+      "items": [
+        {
+          "href": "https://www.google.com/maps/search/?api=1&query=245+Wellness+Avenue+Austin+TX+78701",
+          "icon": "pin",
+          "label": "Our Location",
+          "value": "245 Wellness Avenue, Suite 300, Austin, TX 78701"
+        },
+        {
+          "href": "tel:+15125550194",
+          "icon": "phone",
+          "label": "Call Us",
+          "value": "+1 (512) 555-0194"
+        },
+        {
+          "href": "mailto:care@bloomivfcenter.com",
+          "icon": "mail",
+          "label": "Email Us",
+          "value": "care@bloomivfcenter.com"
+        }
+      ],
+      "title": "Get in Touch",
+      "description": "Our compassionate patient coordinators are here to answer your questions privately and help schedule your consultation."
+    },
+    "heading": {
+      "icon": "mail",
+      "title": "Contact",
+      "pretitle": "Contact Us",
+      "highlight": "Us",
+      "description": "Ready to take your first gentle step? Reach out to our fertility care team today."
+    }
+  }
+}

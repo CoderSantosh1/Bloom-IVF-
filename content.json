@@ -1,0 +1,643 @@
+{
+  "sections": {
+    "Topbar": {
+      "BloomIvfTopbar1": {
+        "items": [
+          {
+            "href": "https://www.google.com/maps/search/?api=1&query=245+Wellness+Avenue+Austin+TX+78701",
+            "icon": "pin",
+            "label": "Our Location",
+            "value": "245 Wellness Avenue, Suite 300, Austin, TX 78701"
+          },
+          {
+            "href": "tel:+15125550194",
+            "icon": "phone",
+            "label": "Call Us",
+            "value": "+1 (512) 555-0194"
+          },
+          {
+            "href": "mailto:care@bloomivfcenter.com",
+            "icon": "mail",
+            "label": "Email Us",
+            "value": "care@bloomivfcenter.com"
+          }
+        ],
+        "socialLabel": "Follow Us:",
+        "socialLinks": [
+          {
+            "url": "https://facebook.com",
+            "icon": "facebook",
+            "name": "Facebook"
+          },
+          {
+            "url": "https://instagram.com",
+            "icon": "instagram",
+            "name": "Instagram"
+          },
+          {
+            "url": "https://youtube.com",
+            "icon": "youtube",
+            "name": "YouTube"
+          },
+          {
+            "url": "https://linkedin.com",
+            "icon": "linkedin",
+            "name": "LinkedIn"
+          }
+        ]
+      }
+    },
+    "Header": {
+      "BloomIvfHeader1": {
+        "logo": {
+          "alt": "Bloom IVF Fertility Center Emblem",
+          "src": "assets/clinic/emblem.svg"
+        },
+        "menu": [
+          {
+            "id": "item-1",
+            "url": "#home",
+            "label": "Home"
+          },
+          {
+            "id": "item-2",
+            "url": "#about",
+            "label": "About Us"
+          },
+          {
+            "id": "item-3",
+            "url": "#treatments",
+            "label": "Treatments"
+          },
+          {
+            "id": "item-4",
+            "url": "#facilities",
+            "label": "Facilities"
+          },
+          {
+            "id": "item-5",
+            "url": "#specialists",
+            "label": "Specialists"
+          },
+          {
+            "id": "item-6",
+            "url": "#testimonials",
+            "label": "Stories"
+          },
+          {
+            "id": "item-7",
+            "url": "#gallery",
+            "label": "Gallery"
+          },
+          {
+            "id": "item-8",
+            "url": "#faq",
+            "label": "FAQs"
+          }
+        ],
+        "name": "Bloom IVF",
+        "action": {
+          "href": "#contact",
+          "name": "Book Visit"
+        },
+        "openMenu": "Open navigation",
+        "subtitle": "Fertility Center",
+        "closeMenu": "Close navigation",
+        "headerType": "sticky",
+        "navigationLabel": "Main navigation"
+      }
+    },
+    "Banner": {
+      "BloomIvfBanner1": {
+        "id": "home",
+        "title": "Bloom IVF",
+        "images": [
+          {
+            "alt": "Joyful couple holding their newborn baby inside the serene Bloom IVF clinic lounge",
+            "src": "assets/clinic/hero-1.jpg"
+          },
+          {
+            "alt": "Compassionate fertility specialist consulting warmly with a hopeful patient",
+            "src": "assets/clinic/facility-ultrasound.jpg"
+          }
+        ],
+        "controls": {
+          "next": "Next slide",
+          "label": "Fertility center highlights",
+          "previous": "Previous slide",
+          "showItem": "Show slide {number}"
+        },
+        "pretitle": "Welcome to",
+        "highlight": "Fertility Center"
+      }
+    },
+    "About": {
+      "BloomIvfAbout1": {
+        "id": "about",
+        "images": {
+          "consultation": {
+            "alt": "Precision ICSI micromanipulation performed inside the Bloom IVF embryology lab",
+            "src": "assets/clinic/treatment-icsi.jpg"
+          },
+          "lab": {
+            "alt": "Embryologist examining samples under a microscope in a modern IVF cleanroom",
+            "src": "assets/clinic/about-lab.jpg"
+          },
+          "mother": {
+            "alt": "Smiling mother tenderly holding her newborn baby beside a sunlit window",
+            "src": "assets/clinic/about-mother.jpg"
+          }
+        },
+        "values": [
+          {
+            "icon": "target",
+            "title": "Our Mission",
+            "description": "To deliver compassionate, evidence-based fertility care that combines cutting-edge embryology with deeply personalized emotional support for every family."
+          },
+          {
+            "icon": "eye",
+            "title": "Our Vision",
+            "description": "To be a trusted beacon of reproductive excellence—turning hope into healthy beginnings through innovation, transparency, and unwavering medical ethics."
+          }
+        ],
+        "heading": {
+          "icon": "heart",
+          "title": "A Place of Hope, Science and",
+          "pretitle": "About Our Clinic",
+          "highlight": "New Beginnings",
+          "description": "Bloom IVF & Fertility Center is a dedicated reproductive medicine institute committed to advanced diagnostics, high success rates, and gentle guidance at every step of your parenthood journey."
+        }
+      }
+    },
+    "Treatments": {
+      "BloomIvfTreatments1": {
+        "id": "treatments",
+        "items": [
+          {
+            "href": "#contact",
+            "icon": "microscope",
+            "tone": "rose",
+            "image": {
+              "alt": "Precision inverted microscope inside the IVF laboratory",
+              "src": "assets/clinic/treatment-ivf.jpg"
+            },
+            "title": "IVF Treatment",
+            "description": "Tailored in-vitro fertilization cycles supported by gentle monitoring and high-precision embryology care."
+          },
+          {
+            "href": "#contact",
+            "icon": "dna",
+            "tone": "teal",
+            "image": {
+              "alt": "Embryologist operating ICSI micromanipulation controls",
+              "src": "assets/clinic/treatment-icsi.jpg"
+            },
+            "title": "ICSI Procedure",
+            "description": "Advanced intracytoplasmic sperm injection designed to maximize fertilization in complex fertility journeys."
+          },
+          {
+            "href": "#contact",
+            "icon": "heart",
+            "tone": "mint",
+            "image": {
+              "alt": "High-resolution ultrasound scan monitor during fertility assessment",
+              "src": "assets/clinic/treatment-iui.jpg"
+            },
+            "title": "IUI Therapy",
+            "description": "Minimally invasive intrauterine insemination carefully timed to support natural conception success."
+          },
+          {
+            "href": "#contact",
+            "icon": "snowflake",
+            "tone": "lilac",
+            "image": {
+              "alt": "Laboratory specialists preparing cryopreservation samples",
+              "src": "assets/clinic/treatment-freezing.jpg"
+            },
+            "title": "Egg Freezing",
+            "description": "Safe vitrification cryopreservation giving you the freedom to preserve your fertility for the future."
+          }
+        ],
+        "heading": {
+          "icon": "sparkles",
+          "title": "Personalized Treatments for",
+          "pretitle": "Our Fertility Programs",
+          "highlight": "Every Journey",
+          "description": "Comprehensive, science-backed reproductive care plans designed around your unique health, comfort, and dreams of building a family."
+        },
+        "actionLabel": "Learn More",
+        "buttonHref": "#contact"
+      }
+    },
+    "ClinicFacilities": {
+      "BloomIvfFacilities1": {
+        "id": "facilities",
+        "items": [
+          {
+            "icon": "microscope",
+            "image": {
+              "alt": "Embryologist working inside the cleanroom genetics and embryology laboratory",
+              "src": "assets/clinic/facility-genetics.jpg"
+            },
+            "title": "Embryology Lab"
+          },
+          {
+            "icon": "monitor",
+            "image": {
+              "alt": "Doctor explaining fertility scan progress in a private consultation room",
+              "src": "assets/clinic/facility-ultrasound.jpg"
+            },
+            "title": "Ultrasound Suite"
+          },
+          {
+            "icon": "heart",
+            "image": {
+              "alt": "Attentive care team supporting a patient in a calm private recovery room",
+              "src": "assets/clinic/facility-consultation.jpg"
+            },
+            "title": "Recovery Suites"
+          },
+          {
+            "icon": "shield",
+            "image": {
+              "alt": "Modern sterile gynecology procedure and examination suite",
+              "src": "assets/clinic/facility-exam.jpg"
+            },
+            "title": "Procedure Room"
+          },
+          {
+            "icon": "dna",
+            "image": {
+              "alt": "High-precision medical diagnostic imaging unit with clinical supervision",
+              "src": "assets/clinic/gallery-vertical.jpg"
+            },
+            "title": "Diagnostic Imaging"
+          },
+          {
+            "icon": "stethoscope",
+            "image": {
+              "alt": "Specialist carefully reviewing diagnostic scans before a treatment cycle",
+              "src": "assets/clinic/gallery-consult.jpg"
+            },
+            "title": "Specialist Care"
+          }
+        ],
+        "heading": {
+          "icon": "clinic",
+          "title": "World-Class Facilities for",
+          "pretitle": "Our Facilities",
+          "highlight": "Trusted Care",
+          "description": "A serene, ISO-certified reproductive center equipped with advanced cleanroom technology, private recovery suites, and compassionate clinical spaces."
+        }
+      }
+    },
+    "IvfTeam": {
+      "BloomIvfTeam1": {
+        "id": "specialists",
+        "items": [
+          {
+            "icon": "stethoscope",
+            "name": "Dr. Ananya Rao",
+            "image": {
+              "alt": "Dr. Ananya Rao, Medical Director and Senior IVF Specialist",
+              "src": "assets/clinic/doctor-ananya.jpg"
+            },
+            "designation": "Medical Director & IVF Specialist"
+          },
+          {
+            "icon": "dna",
+            "name": "Dr. Kabir Malhotra",
+            "image": {
+              "alt": "Dr. Kabir Malhotra, Reproductive Endocrinologist",
+              "src": "assets/clinic/doctor-kabir.jpg"
+            },
+            "designation": "Reproductive Endocrinologist"
+          },
+          {
+            "icon": "microscope",
+            "name": "Dr. Nadia Mensah",
+            "image": {
+              "alt": "Dr. Nadia Mensah, Chief Embryologist",
+              "src": "assets/clinic/gallery-team-discuss.jpg"
+            },
+            "designation": "Chief Embryologist"
+          },
+          {
+            "icon": "heart",
+            "name": "Dr. Arjun Mehta",
+            "image": {
+              "alt": "Dr. Arjun Mehta, Andrology and Fertility Specialist",
+              "src": "assets/clinic/gallery-hallway.jpg"
+            },
+            "designation": "Andrology & Fertility Specialist"
+          }
+        ],
+        "heading": {
+          "icon": "users",
+          "title": "Meet Our Experienced &",
+          "pretitle": "Our Specialists",
+          "highlight": "Caring Doctors",
+          "description": "A multidisciplinary team of board-certified fertility doctors, embryologists, and counselors dedicated to guiding you with empathy and precision."
+        },
+        "controls": {
+          "next": "Next specialist",
+          "label": "Fertility specialists",
+          "previous": "Previous specialist",
+          "showItem": "Show specialist {number}"
+        }
+      }
+    },
+    "Testimonial": {
+      "BloomIvfTestimonial1": {
+        "id": "testimonials",
+        "items": [
+          {
+            "name": "Mrs. Priya & Arjun Nair",
+            "image": {
+              "alt": "Smiling mother holding her newborn baby after treatment at Bloom IVF",
+              "src": "assets/clinic/about-mother.jpg"
+            },
+            "rating": 5,
+            "message": "After four difficult years, Bloom IVF gave us our miracle. Every doctor, embryologist, and nurse treated us like family—always patient, transparent, and filled with genuine warmth.",
+            "designation": "Proud Parents of Baby Aarav"
+          },
+          {
+            "name": "Mrs. Kavya & Rohan Verma",
+            "image": {
+              "alt": "Happy parents cradling their newborn baby together",
+              "src": "assets/clinic/hero-1.jpg"
+            },
+            "rating": 5,
+            "message": "From our very first consultation to holding our healthy daughter in our arms, the team explained every step clearly and supported us emotionally through the entire IVF journey.",
+            "designation": "Proud Parents of Baby Meera"
+          }
+        ],
+        "heading": {
+          "icon": "quote",
+          "title": "What Our",
+          "suffix": "Say",
+          "pretitle": "Patient Stories",
+          "highlight": "Happy Families",
+          "description": "Heartfelt stories and real experiences shared by parents whose dreams of growing their families began at Bloom IVF."
+        },
+        "controls": {
+          "next": "Next story",
+          "label": "Patient testimonials",
+          "previous": "Previous story",
+          "showItem": "Show story {number}"
+        },
+        "ratingLabel": "{rating} out of 5 stars"
+      }
+    },
+    "IvfGallery": {
+      "BloomIvfGallery1": {
+        "id": "gallery",
+        "items": [
+          {
+            "image": {
+              "alt": "Sonography room equipped for high-resolution prenatal imaging",
+              "src": "assets/clinic/gallery-care.jpg"
+            },
+            "layout": "campus"
+          },
+          {
+            "image": {
+              "alt": "Calm and welcoming reception lounge at Bloom IVF",
+              "src": "assets/clinic/facility-reception.jpg"
+            },
+            "layout": "group"
+          },
+          {
+            "image": {
+              "alt": "Fertility laboratory scientists reviewing test samples",
+              "src": "assets/clinic/treatment-freezing.jpg"
+            },
+            "layout": "lab"
+          },
+          {
+            "image": {
+              "alt": "Clinical fertility specialist ready for morning rounds",
+              "src": "assets/clinic/doctor-vikram.jpg"
+            },
+            "layout": "team"
+          },
+          {
+            "image": {
+              "alt": "One-on-one consultation reviewing a tailored fertility care plan",
+              "src": "assets/clinic/hero-2.jpg"
+            },
+            "layout": "football"
+          },
+          {
+            "image": {
+              "alt": "Specialist tracking cycle milestones on a digital tablet",
+              "src": "assets/clinic/gallery-team-smile.jpg"
+            },
+            "layout": "reading"
+          },
+          {
+            "image": {
+              "alt": "Modern diagnostic imaging suite for comprehensive evaluations",
+              "src": "assets/clinic/gallery-scan.jpg"
+            },
+            "layout": "dance"
+          }
+        ],
+        "heading": {
+          "icon": "camera",
+          "title": "Inside Our Clinic in",
+          "pretitle": "Our Gallery",
+          "highlight": "Pictures",
+          "description": "A glimpse into our serene patient spaces, modern embryology laboratories, and compassionate clinical team."
+        }
+      }
+    },
+    "FAQ": {
+      "BloomIvfFAQ1": {
+        "id": "faq",
+        "heading": {
+          "icon": "sparkles",
+          "title": "Frequently Asked",
+          "pretitle": "FAQs",
+          "highlight": "Questions",
+          "description": "Clear, reassuring answers to common questions about fertility evaluations, IVF cycles, costs, and preparing for your first visit."
+        },
+        "faqItems": [
+          {
+            "answer": "Your first visit includes a relaxed, private consultation with a fertility specialist, a review of your medical history, and baseline diagnostic guidance tailored to your goals.",
+            "question": "What happens during the first fertility consultation?"
+          },
+          {
+            "answer": "A standard IVF cycle typically takes 4 to 6 weeks from initial ovarian stimulation through egg retrieval, fertilization in our embryology lab, and gentle embryo transfer.",
+            "question": "How long does an IVF treatment cycle take?"
+          },
+          {
+            "answer": "Yes. Egg and embryo vitrification uses ultra-rapid freezing technology to preserve reproductive potential safely for years with high post-thaw survival rates.",
+            "question": "Do you offer egg and embryo freezing services?"
+          },
+          {
+            "answer": "Most steps are well tolerated. Stimulation involves tiny daily injections, and egg retrieval is performed under light sedation in our calm recovery suite so you feel comfortable.",
+            "question": "Is the IVF procedure painful?"
+          },
+          {
+            "answer": "We provide transparent, itemized treatment plans before any cycle begins, along with flexible payment options and dedicated financial counseling.",
+            "question": "Are transparent packages and financing available?"
+          }
+        ]
+      }
+    },
+    "Contact": {
+      "BloomIvfContact1": {
+        "id": "contact",
+        "form": {
+          "title": "Book a Consultation",
+          "fields": {
+            "name": "Your Name",
+            "email": "Your Email",
+            "phone": "Your Phone",
+            "inquiry": "Select Treatment",
+            "message": "Your Message"
+          },
+          "options": [
+            "IVF Consultation",
+            "ICSI & Male Fertility",
+            "IUI Therapy",
+            "Egg Freezing",
+            "General Inquiry"
+          ],
+          "feedback": "Review and send the draft in your email app.",
+          "recipient": "care@bloomivfcenter.com",
+          "submitLabel": "Request Callback"
+        },
+        "details": {
+          "items": [
+            {
+              "href": "https://www.google.com/maps/search/?api=1&query=245+Wellness+Avenue+Austin+TX+78701",
+              "icon": "pin",
+              "label": "Our Location",
+              "value": "245 Wellness Avenue, Suite 300, Austin, TX 78701"
+            },
+            {
+              "href": "tel:+15125550194",
+              "icon": "phone",
+              "label": "Call Us",
+              "value": "+1 (512) 555-0194"
+            },
+            {
+              "href": "mailto:care@bloomivfcenter.com",
+              "icon": "mail",
+              "label": "Email Us",
+              "value": "care@bloomivfcenter.com"
+            }
+          ],
+          "title": "Get in Touch",
+          "description": "Our compassionate patient coordinators are here to answer your questions privately and help schedule your consultation."
+        },
+        "heading": {
+          "icon": "mail",
+          "title": "Contact",
+          "pretitle": "Contact Us",
+          "highlight": "Us",
+          "description": "Ready to take your first gentle step? Reach out to our fertility care team today."
+        }
+      }
+    },
+    "Footer": {
+      "BloomIvfFooter1": {
+        "data": "",
+        "logo": {
+          "alt": "Bloom IVF Fertility Center Emblem",
+          "src": "assets/clinic/emblem-footer.svg"
+        },
+        "brand": {
+          "name": "Bloom IVF",
+          "subtitle": "Fertility Center",
+          "links": [
+            {
+              "name": "Home",
+              "href": "#home"
+            }
+          ]
+        },
+        "items": [
+          {
+            "href": "https://www.google.com/maps/search/?api=1&query=245+Wellness+Avenue+Austin+TX+78701",
+            "icon": "pin",
+            "label": "Our Location",
+            "value": "245 Wellness Avenue, Suite 300, Austin, TX 78701"
+          },
+          {
+            "href": "tel:+15125550194",
+            "icon": "phone",
+            "label": "Call Us",
+            "value": "+1 (512) 555-0194"
+          },
+          {
+            "href": "mailto:care@bloomivfcenter.com",
+            "icon": "mail",
+            "label": "Email Us",
+            "value": "care@bloomivfcenter.com"
+          }
+        ],
+        "social": "",
+        "socialLinks": [
+          {
+            "url": "https://facebook.com",
+            "icon": "facebook",
+            "name": "Facebook"
+          },
+          {
+            "url": "https://instagram.com",
+            "icon": "instagram",
+            "name": "Instagram"
+          },
+          {
+            "url": "https://youtube.com",
+            "icon": "youtube",
+            "name": "YouTube"
+          },
+          {
+            "url": "https://linkedin.com",
+            "icon": "linkedin",
+            "name": "LinkedIn"
+          }
+        ],
+        "quickLinks": [
+          {
+            "href": "#home",
+            "name": "Home"
+          },
+          {
+            "href": "#about",
+            "name": "About Us"
+          },
+          {
+            "href": "#treatments",
+            "name": "Treatments"
+          },
+          {
+            "href": "#facilities",
+            "name": "Facilities"
+          },
+          {
+            "href": "#specialists",
+            "name": "Specialists"
+          },
+          {
+            "href": "#testimonials",
+            "name": "Stories"
+          },
+          {
+            "href": "#faq",
+            "name": "FAQs"
+          }
+        ],
+        "description": "Compassionate, evidence-based reproductive medicine helping hopeful couples turn dreams of parenthood into joyful new beginnings.",
+        "socialLabel": "Follow Us",
+        "contactLabel": "Contact Info",
+        "copyrightText": "© 2026 Bloom IVF & Fertility Center. All Rights Reserved.",
+        "quickLinksLabel": "Quick Links"
+      }
+    }
+  }
+}

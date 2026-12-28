@@ -1,0 +1,42 @@
+{
+  "key": "BloomIvfFAQ1",
+  "sectionType": "FAQ",
+  "folder": "faq",
+  "name": "BloomIvfFAQ1",
+  "editorFields": [
+    "heading",
+    "faqItems"
+  ],
+  "defaultContent": {
+    "id": "faq",
+    "heading": {
+      "icon": "sparkles",
+      "title": "Frequently Asked",
+      "pretitle": "FAQs",
+      "highlight": "Questions",
+      "description": "Clear, reassuring answers to common questions about fertility evaluations, IVF cycles, costs, and preparing for your first visit."
+    },
+    "faqItems": [
+      {
+        "answer": "Your first visit includes a relaxed, private consultation with a fertility specialist, a review of your medical history, and baseline diagnostic guidance tailored to your goals.",
+        "question": "What happens during the first fertility consultation?"
+      },
+      {
+        "answer": "A standard IVF cycle typically takes 4 to 6 weeks from initial ovarian stimulation through egg retrieval, fertilization in our embryology lab, and gentle embryo transfer.",
+        "question": "How long does an IVF treatment cycle take?"
+      },
+      {
+        "answer": "Yes. Egg and embryo vitrification uses ultra-rapid freezing technology to preserve reproductive potential safely for years with high post-thaw survival rates.",
+        "question": "Do you offer egg and embryo freezing services?"
+      },
+      {
+        "answer": "Most steps are well tolerated. Stimulation involves tiny daily injections, and egg retrieval is performed under light sedation in our calm recovery suite so you feel comfortable.",
+        "question": "Is the IVF procedure painful?"
+      },
+      {
+        "answer": "We provide transparent, itemized treatment plans before any cycle begins, along with flexible payment options and dedicated financial counseling.",
+        "question": "Are transparent packages and financing available?"
+      }
+    ]
+  }
+}

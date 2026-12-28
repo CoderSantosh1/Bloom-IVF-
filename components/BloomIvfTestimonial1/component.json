@@ -1,0 +1,50 @@
+{
+  "key": "BloomIvfTestimonial1",
+  "sectionType": "Testimonial",
+  "folder": "testimonial",
+  "name": "BloomIvfTestimonial1",
+  "editorFields": [
+    "heading",
+    "items"
+  ],
+  "defaultContent": {
+    "id": "testimonials",
+    "items": [
+      {
+        "name": "Mrs. Priya & Arjun Nair",
+        "image": {
+          "alt": "Smiling mother holding her newborn baby after treatment at Bloom IVF",
+          "src": "assets/clinic/about-mother.jpg"
+        },
+        "rating": 5,
+        "message": "After four difficult years, Bloom IVF gave us our miracle. Every doctor, embryologist, and nurse treated us like family—always patient, transparent, and filled with genuine warmth.",
+        "designation": "Proud Parents of Baby Aarav"
+      },
+      {
+        "name": "Mrs. Kavya & Rohan Verma",
+        "image": {
+          "alt": "Happy parents cradling their newborn baby together",
+          "src": "assets/clinic/hero-1.jpg"
+        },
+        "rating": 5,
+        "message": "From our very first consultation to holding our healthy daughter in our arms, the team explained every step clearly and supported us emotionally through the entire IVF journey.",
+        "designation": "Proud Parents of Baby Meera"
+      }
+    ],
+    "heading": {
+      "icon": "quote",
+      "title": "What Our",
+      "suffix": "Say",
+      "pretitle": "Patient Stories",
+      "highlight": "Happy Families",
+      "description": "Heartfelt stories and real experiences shared by parents whose dreams of growing their families began at Bloom IVF."
+    },
+    "controls": {
+      "next": "Next story",
+      "label": "Patient testimonials",
+      "previous": "Previous story",
+      "showItem": "Show story {number}"
+    },
+    "ratingLabel": "{rating} out of 5 stars"
+  }
+}

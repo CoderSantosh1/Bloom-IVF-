@@ -1,0 +1,112 @@
+{
+  "key": "BloomIvfFooter1",
+  "sectionType": "Footer",
+  "folder": "footer",
+  "name": "BloomIvfFooter1",
+  "editorFields": [
+    "logo",
+    "description",
+    "quickLinksLabel",
+    "quickLinks",
+    "contactLabel",
+    "items",
+    "socialLabel",
+    "socialLinks",
+    "copyrightText"
+  ],
+  "defaultContent": {
+    "data": "",
+    "logo": {
+      "alt": "Bloom IVF Fertility Center Emblem",
+      "src": "assets/clinic/emblem-footer.svg"
+    },
+    "brand": {
+      "name": "Bloom IVF",
+      "subtitle": "Fertility Center",
+      "links": [
+        {
+          "name": "Home",
+          "href": "#home"
+        }
+      ]
+    },
+    "items": [
+      {
+        "href": "https://www.google.com/maps/search/?api=1&query=245+Wellness+Avenue+Austin+TX+78701",
+        "icon": "pin",
+        "label": "Our Location",
+        "value": "245 Wellness Avenue, Suite 300, Austin, TX 78701"
+      },
+      {
+        "href": "tel:+15125550194",
+        "icon": "phone",
+        "label": "Call Us",
+        "value": "+1 (512) 555-0194"
+      },
+      {
+        "href": "mailto:care@bloomivfcenter.com",
+        "icon": "mail",
+        "label": "Email Us",
+        "value": "care@bloomivfcenter.com"
+      }
+    ],
+    "social": "",
+    "socialLinks": [
+      {
+        "url": "https://facebook.com",
+        "icon": "facebook",
+        "name": "Facebook"
+      },
+      {
+        "url": "https://instagram.com",
+        "icon": "instagram",
+        "name": "Instagram"
+      },
+      {
+        "url": "https://youtube.com",
+        "icon": "youtube",
+        "name": "YouTube"
+      },
+      {
+        "url": "https://linkedin.com",
+        "icon": "linkedin",
+        "name": "LinkedIn"
+      }
+    ],
+    "quickLinks": [
+      {
+        "href": "#home",
+        "name": "Home"
+      },
+      {
+        "href": "#about",
+        "name": "About Us"
+      },
+      {
+        "href": "#treatments",
+        "name": "Treatments"
+      },
+      {
+        "href": "#facilities",
+        "name": "Facilities"
+      },
+      {
+        "href": "#specialists",
+        "name": "Specialists"
+      },
+      {
+        "href": "#testimonials",
+        "name": "Stories"
+      },
+      {
+        "href": "#faq",
+        "name": "FAQs"
+      }
+    ],
+    "description": "Compassionate, evidence-based reproductive medicine helping hopeful couples turn dreams of parenthood into joyful new beginnings.",
+    "socialLabel": "Follow Us",
+    "contactLabel": "Contact Info",
+    "copyrightText": "© 2026 Bloom IVF & Fertility Center. All Rights Reserved.",
+    "quickLinksLabel": "Quick Links"
+  }
+}

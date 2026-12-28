@@ -1,0 +1,47 @@
+{
+  "key": "BloomIvfAbout1",
+  "sectionType": "About",
+  "folder": "about",
+  "name": "BloomIvfAbout1",
+  "editorFields": [
+    "heading",
+    "images",
+    "values"
+  ],
+  "defaultContent": {
+    "id": "about",
+    "images": {
+      "consultation": {
+        "alt": "Precision ICSI micromanipulation performed inside the Bloom IVF embryology lab",
+        "src": "assets/clinic/treatment-icsi.jpg"
+      },
+      "lab": {
+        "alt": "Embryologist examining samples under a microscope in a modern IVF cleanroom",
+        "src": "assets/clinic/about-lab.jpg"
+      },
+      "mother": {
+        "alt": "Smiling mother tenderly holding her newborn baby beside a sunlit window",
+        "src": "assets/clinic/about-mother.jpg"
+      }
+    },
+    "values": [
+      {
+        "icon": "target",
+        "title": "Our Mission",
+        "description": "To deliver compassionate, evidence-based fertility care that combines cutting-edge embryology with deeply personalized emotional support for every family."
+      },
+      {
+        "icon": "eye",
+        "title": "Our Vision",
+        "description": "To be a trusted beacon of reproductive excellence—turning hope into healthy beginnings through innovation, transparency, and unwavering medical ethics."
+      }
+    ],
+    "heading": {
+      "icon": "heart",
+      "title": "A Place of Hope, Science and",
+      "pretitle": "About Our Clinic",
+      "highlight": "New Beginnings",
+      "description": "Bloom IVF & Fertility Center is a dedicated reproductive medicine institute committed to advanced diagnostics, high success rates, and gentle guidance at every step of your parenthood journey."
+    }
+  }
+}

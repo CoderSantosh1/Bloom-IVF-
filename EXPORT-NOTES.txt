@@ -1,0 +1,11 @@
+Lestow Theme Upload package (transformed to IVF & Fertility Center theme)
+Export key: bloom-ivf-20261228195713
+Category slug: healthcare
+Prefix rename: BrightSchool -> BloomIvf
+Font family: Lora (heading) / Plus Jakarta Sans (body & button)
+Color palette: Deep Clinic Teal (#0c2f3a), Serene Aqua (#2aa8a5), Rosewood Berry (#a84b63), Whisper Mist (#f0f8f7)
+
+Next steps:
+1) Run `pnpm dev` (or `npm run dev`) to preview locally
+2) Run `pnpm build` (or `npm run build`) to verify the production build
+3) ZIP this folder (excluding node_modules and dist) and upload at /admin/theme-upload

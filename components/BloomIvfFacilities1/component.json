@@ -1,0 +1,70 @@
+{
+  "key": "BloomIvfFacilities1",
+  "sectionType": "ClinicFacilities",
+  "folder": "page",
+  "name": "BloomIvfFacilities1",
+  "editorFields": [
+    "heading",
+    "items"
+  ],
+  "defaultContent": {
+    "id": "facilities",
+    "items": [
+      {
+        "icon": "microscope",
+        "image": {
+          "alt": "Embryologist working inside the cleanroom genetics and embryology laboratory",
+          "src": "assets/clinic/facility-genetics.jpg"
+        },
+        "title": "Embryology Lab"
+      },
+      {
+        "icon": "monitor",
+        "image": {
+          "alt": "Doctor explaining fertility scan progress in a private consultation room",
+          "src": "assets/clinic/facility-ultrasound.jpg"
+        },
+        "title": "Ultrasound Suite"
+      },
+      {
+        "icon": "heart",
+        "image": {
+          "alt": "Attentive care team supporting a patient in a calm private recovery room",
+          "src": "assets/clinic/facility-consultation.jpg"
+        },
+        "title": "Recovery Suites"
+      },
+      {
+        "icon": "shield",
+        "image": {
+          "alt": "Modern sterile gynecology procedure and examination suite",
+          "src": "assets/clinic/facility-exam.jpg"
+        },
+        "title": "Procedure Room"
+      },
+      {
+        "icon": "dna",
+        "image": {
+          "alt": "High-precision medical diagnostic imaging unit with clinical supervision",
+          "src": "assets/clinic/gallery-vertical.jpg"
+        },
+        "title": "Diagnostic Imaging"
+      },
+      {
+        "icon": "stethoscope",
+        "image": {
+          "alt": "Specialist carefully reviewing diagnostic scans before a treatment cycle",
+          "src": "assets/clinic/gallery-consult.jpg"
+        },
+        "title": "Specialist Care"
+      }
+    ],
+    "heading": {
+      "icon": "clinic",
+      "title": "World-Class Facilities for",
+      "pretitle": "Our Facilities",
+      "highlight": "Trusted Care",
+      "description": "A serene, ISO-certified reproductive center equipped with advanced cleanroom technology, private recovery suites, and compassionate clinical spaces."
+    }
+  }
+}

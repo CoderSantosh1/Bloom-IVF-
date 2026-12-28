@@ -1,0 +1,15 @@
+# Local Vite dev/preview files (keep GitHub repo in pure Lestow theme structure)
+node_modules/
+dist/
+package.json
+package-lock.json
+pnpm-lock.yaml
+pnpm-workspace.yaml
+vite.config.js
+vite.config.ts
+index.html
+src/
+
+# OS & editor files
+.DS_Store
+*.local

@@ -1,0 +1,71 @@
+{
+  "key": "BloomIvfGallery1",
+  "sectionType": "IvfGallery",
+  "folder": "gallery",
+  "name": "BloomIvfGallery1",
+  "editorFields": [
+    "heading",
+    "items"
+  ],
+  "defaultContent": {
+    "id": "gallery",
+    "items": [
+      {
+        "image": {
+          "alt": "Sonography room equipped for high-resolution prenatal imaging",
+          "src": "assets/clinic/gallery-care.jpg"
+        },
+        "layout": "campus"
+      },
+      {
+        "image": {
+          "alt": "Calm and welcoming reception lounge at Bloom IVF",
+          "src": "assets/clinic/facility-reception.jpg"
+        },
+        "layout": "group"
+      },
+      {
+        "image": {
+          "alt": "Fertility laboratory scientists reviewing test samples",
+          "src": "assets/clinic/treatment-freezing.jpg"
+        },
+        "layout": "lab"
+      },
+      {
+        "image": {
+          "alt": "Clinical fertility specialist ready for morning rounds",
+          "src": "assets/clinic/doctor-vikram.jpg"
+        },
+        "layout": "team"
+      },
+      {
+        "image": {
+          "alt": "One-on-one consultation reviewing a tailored fertility care plan",
+          "src": "assets/clinic/hero-2.jpg"
+        },
+        "layout": "football"
+      },
+      {
+        "image": {
+          "alt": "Specialist tracking cycle milestones on a digital tablet",
+          "src": "assets/clinic/gallery-team-smile.jpg"
+        },
+        "layout": "reading"
+      },
+      {
+        "image": {
+          "alt": "Modern diagnostic imaging suite for comprehensive evaluations",
+          "src": "assets/clinic/gallery-scan.jpg"
+        },
+        "layout": "dance"
+      }
+    ],
+    "heading": {
+      "icon": "camera",
+      "title": "Inside Our Clinic in",
+      "pretitle": "Our Gallery",
+      "highlight": "Pictures",
+      "description": "A glimpse into our serene patient spaces, modern embryology laboratories, and compassionate clinical team."
+    }
+  }
+}

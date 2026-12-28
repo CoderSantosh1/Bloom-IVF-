@@ -1,0 +1,64 @@
+{
+  "key": "BloomIvfTeam1",
+  "sectionType": "IvfTeam",
+  "folder": "team",
+  "name": "BloomIvfTeam1",
+  "editorFields": [
+    "heading",
+    "items"
+  ],
+  "defaultContent": {
+    "id": "specialists",
+    "items": [
+      {
+        "icon": "stethoscope",
+        "name": "Dr. Ananya Rao",
+        "image": {
+          "alt": "Dr. Ananya Rao, Medical Director and Senior IVF Specialist",
+          "src": "assets/clinic/doctor-ananya.jpg"
+        },
+        "designation": "Medical Director & IVF Specialist"
+      },
+      {
+        "icon": "dna",
+        "name": "Dr. Kabir Malhotra",
+        "image": {
+          "alt": "Dr. Kabir Malhotra, Reproductive Endocrinologist",
+          "src": "assets/clinic/doctor-kabir.jpg"
+        },
+        "designation": "Reproductive Endocrinologist"
+      },
+      {
+        "icon": "microscope",
+        "name": "Dr. Nadia Mensah",
+        "image": {
+          "alt": "Dr. Nadia Mensah, Chief Embryologist",
+          "src": "assets/clinic/gallery-team-discuss.jpg"
+        },
+        "designation": "Chief Embryologist"
+      },
+      {
+        "icon": "heart",
+        "name": "Dr. Arjun Mehta",
+        "image": {
+          "alt": "Dr. Arjun Mehta, Andrology and Fertility Specialist",
+          "src": "assets/clinic/gallery-hallway.jpg"
+        },
+        "designation": "Andrology & Fertility Specialist"
+      }
+    ],
+    "heading": {
+      "icon": "users",
+      "title": "Meet Our Experienced &",
+      "pretitle": "Our Specialists",
+      "highlight": "Caring Doctors",
+      "description": "A multidisciplinary team of board-certified fertility doctors, embryologists, and counselors dedicated to guiding you with empathy and precision."
+    },
+    "controls": {
+      "next": "Next specialist",
+      "label": "Fertility specialists",
+      "previous": "Previous specialist",
+      "showItem": "Show specialist {number}"
+    }
+  }
+}
