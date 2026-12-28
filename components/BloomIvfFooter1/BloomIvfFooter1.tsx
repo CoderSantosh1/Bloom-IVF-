@@ -155,7 +155,7 @@ export default function BloomIvfFooter1({ data = {} }) {
   const logoAlt = data.logoAlt || (data.logo && typeof data.logo === "object" ? data.logo.alt : "") || "";
   const quickLinks = Array.isArray(data.quickLinks) ? data.quickLinks : [];
   const contactItems = Array.isArray(data.items) ? data.items : [];
-  const copyright = String(data.copyrightText ?? "").trim();
+  const copyright = String(data.copyrightText ?? "").replace(/\s*[|•·-]?\s*Powered by Lestow\.?/gi, "").trim();
   const textColor = data.footerTextColor ? { color: data.footerTextColor } : undefined;
   const titleClass = "mb-4 text-lg font-bold after:mt-2 after:block after:h-[3px] after:w-12 after:bg-[var(--color-gold)]";
   const columnClass = "lg:border-l lg:border-white/20 lg:pl-7 xl:pl-9";
@@ -214,7 +214,10 @@ export default function BloomIvfFooter1({ data = {} }) {
       <div className="border-t border-white/25">
         <Container className="flex flex-wrap items-center gap-x-1.5 gap-y-1 py-4 text-xs text-white/80 sm:text-sm">
           {copyright ? <span data-editor-inline-format-key="field:copyrightText" style={textColor}>{copyright}</span> : null}
-          
+          <span data-lestow-copyright data-editor-no-inline style={textColor}>
+            Powered by{" "}
+            <a href="https://lestow.com" target="_blank" rel="noopener noreferrer" className="font-semibold underline underline-offset-2 hover:text-teal-300">Lestow</a>
+          </span>
         </Container>
       </div>
     </footer>
